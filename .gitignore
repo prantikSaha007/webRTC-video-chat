@@ -1,0 +1,5 @@
+server/.env.example
+client/.env.example
+client/node_modules
+server/node_modules
+client/dist

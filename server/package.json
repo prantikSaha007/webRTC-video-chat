@@ -1,0 +1,16 @@
+{
+  "name": "nexcall-server",
+  "version": "2.0.0",
+  "description": "NexCall multi-party WebRTC signaling server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
